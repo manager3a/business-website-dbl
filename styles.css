@@ -1213,6 +1213,9 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   align-items: center;
   gap: var(--space-sm);
 }
+.footer__logo-link { display: inline-flex; flex-shrink: 0; transition: opacity var(--duration-base) var(--ease-signature); }
+.footer__logo-link:hover,
+.footer__logo-link:focus-visible { opacity: 0.8; }
 .footer__logo-svg { height: 40px; width: auto; flex-shrink: 0; }
 .footer__tagline { color: var(--color-text-faint); font-size: 0.9rem; line-height: 1.4; }
 
